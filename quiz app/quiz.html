@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="quiz.css">
+    <title>Quiz App</title>
+</head>
+<body>
+    <div class="container">
+        <div class="quiz">
+            <div class="score-texts">Score: 0</div>
+            <div>
+                
+                <div id="question">Question Text</div>
+            </div>
+            <div class="">
+                <ul class="option_group">
+                    <li>
+                   <input type="checkbox">
+                     <label class="option">Option 1</label>
+                    </li>
+                    <li>
+                       <input type="checkbox">
+                        <label class="option">Option 2</label>
+                    </li>
+                    <li>
+                        <input type="checkbox">
+                        <label class="option">Option 3</label>
+                    </li>
+                    <li>
+                        <input type="checkbox">
+                        <label class="option">Option 4</label>
+                    </li>
+                </ul>
+            </div>
+            <div class="submit-button">
+                <button id="submit">Submit Answer</button>
+            </div>
+        </div>
+        <div class="result-box">
+            <div class="result-title">
+                <h1>Your Result</h1>
+            </div>
+            <div class="score-text"></div>
+            <div class="buttons">
+                <button id="restart">Restart Quiz</button>
+            </div>
+        </div>
+    </div>
+    <script src="quiz.js"></script>
+</body>
+</html>

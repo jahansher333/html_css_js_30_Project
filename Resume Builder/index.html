@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="resme.css">
+    <title>Document</title>
+</head>
+<body>
+    <!-- resume div -->
+<div class="resme">
+    <!-- sidebar -->
+     <div class="side1">
+    <aside class="sidebar">
+        <div class="logo">
+            <i class="fa-solid fa-file"></i>
+            <div>
+                <h2>Resume Builder</h2>
+                <p>Professional & Modern</p>
+            </div>
+            
+        </div>
+
+        <div class="template">
+            <h4><i class="fa-solid fa-affiliatetheme"></i>Choose Template</h4>
+            <div class="selected-template">
+            <div class="active">
+                <i class="fa-solid fa-circle-user" style="background-color:#dcd1f7; color: blue; "></i>
+                <p>Modern</p>
+            </div>
+            <div class="active">
+                <i class="fa-solid fa-briefcase" style="background-color: #d3f1d7; color: #2fac63" ></i>
+                <p>Classic</p>
+            </div>
+            <div class="active">
+                <i class="fa-solid fa-graduation-cap" style="background-color: #f0e6ff; color: #6f2c91;"></i>
+                <p>Creative</p>
+            </div>
+            </div>
+        </div>
+
+        <div class="progress-container">
+            <span>Completion Progress</span> <span>75%</span>
+            <div class="progress-bar"
+                style="width: 100%; background: #e0e0e0; height: 10px; border-radius: 5px; overflow: hidden;">
+                <div class="progress" style="width: 75%; background:  linear-gradient(to right, #973DA4, #FF5CCC); height: 100%;"></div>
+            </div>
+            <span>Getting there!</span> <span>Almost done</span>
+        </div>
+
+        <div>
+            <form action="">
+                <div class="Personal">
+                    <div class="title">
+                        <i class="fa-solid fa-user"></i>
+                        <h1>Personal Information</h1>
+                    </div>
+                    
+                    <div class="Personal_inp">
+                    <input type="file" name="" id="img" oninput="generatecv">
+                    <input type="text" placeholder="Full Name" id="name">
+                    <input type="text" placeholder="Job Title" id="job" oninput="generatecv">
+                    <input type="text" placeholder="Email" id="email" oninput="generatecv">
+                    <input type="text" placeholder="Phone" id="phone" oninput="generatecv">
+                    <input type="text" placeholder="Address" id="address" oninput="generatecv">
+                    <input type="url" placeholder="linkedin" id="linkedin" oninput="generatecv">
+                    </div>
+                </div>
+
+                <div class="Personal">
+                    <div class="title">
+                        <i class="fa-solid fa-user"></i>
+                        <h1>Personal Summary</h1>
+                    </div>
+                    <div class="Personal_inp">
+                        <textarea name="" id="" cols="30" rows="15" readonly></textarea>
+                    </div>
+                    
+                </div>
+
+
+                <div class="Work">
+                    <div class="title">
+                        <i class="fa-solid fa-briefcase"></i>
+                         <h1>Work Experience</h1>
+                    </div>
+
+                   <div class="work_inp">
+                    <input type="text" placeholder="Job Title">
+                    <input type="text" placeholder="Company">
+                    <input type="text" placeholder="Start Date">
+                    <input type="text" placeholder="End Date">
+                    <input type="text" placeholder="Description">
+                    <input type="text" placeholder="Description">
+                    <input type="text" placeholder="Description">
+                    </div>
+                </div>
+
+                <div class="Edu">
+                    <div class="title">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        <h1>Education</h1>
+
+                    </div>
+                    <div class="edu_inp">
+                    <input type="text" placeholder="Degree">
+                    <input type="text" placeholder="School">
+                    <input type="text" placeholder="Start Date">
+                    <input type="text" placeholder="End Date">
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <div class="title">
+                        <i class="fa-solid fa-code"></i>
+                       <h1>Skills & Technologies</h1>
+                    </div>
+                    <div class="skill_inp">
+                    <input type="text" placeholder="Skill">
+                    <input type="button" value="+ Add Skill">
+                    </div>
+                    <div class="skill-btn">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>React</span>
+                        <span>Node.js</span>
+                    </div>
+                </div>
+            </form>
+
+            <div class="down_btn">
+                <button style="background: linear-gradient(to right, #973DA4, #160812);" id="generateBtn"><i class="fa-solid fa-save"></i>Save</button>
+                <button  onclick="printbtn()"  style="background: #c6c9c6; color: #2e2e2e;"><i class="fa-solid fa-download"></i>Download</button>
+            </div>
+        </div>
+    </aside>
+    </div>
+    <div class="side2">
+    <!-- header -->
+    <header class="header1">
+        <div>
+            <h1>Resume Preview</h1>
+            <p>Live preview of your professional resume</p>
+        </div>
+        <div class="view-btn">
+            <button><i class="fa-solid fa-desktop"></i>Desktop</button>
+            <button><i class="fa-solid fa-mobile"></i>Mobile</button>
+            <div>
+                <i class="fa-solid fa-eye"></i>
+                <i class="fa-brands fa-affiliatetheme"></i>
+            </div>
+        </div>
+        
+
+    </header>
+
+     <!-- resume -->
+    <div id="resume-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="profile">
+                <div class="avatar" id="imgs">JA</div>
+                <div class="info">
+                    <h1 id="res_name">John Anderson</h1>
+                    <p class="role" id="res_job">Senior Software Engineer</p>
+                    <div class="contact">
+                        <span><i class="lucide-mail"></i> <span id="res_email"></span>email </span></span>
+                        <span><i class="lucide-phone"></i> <span id="res_phone">+1 (555) 123-4567</span></span>
+                        <span><i class="lucide-map-pin"></i> <span id="res_address">New York, NY</span></span>
+                        <span><i class="lucide-linkedin"></i> <span id="res_linkedin"></span>linkedin.com/in/johnanderson</span></span>
+                    </div>
+                </div>
+            </div>
+        </header>
+    
+        <!-- Summary -->
+        <section class="section">
+            <div class="section-title">
+                <i class="lucide-user"></i>
+                <h2>Professional Summary</h2>
+            </div>
+            <p class="text">
+                Experienced software engineer with 8+ years in full-stack development,
+                specializing in React, Node.js, and cloud technologies. Proven track
+                record of building scalable, functional teams and delivering scalable
+                solutions that drive business growth.
+            </p>
+        </section>
+    
+        <!-- Work Experience -->
+        <section class="section">
+            <div class="section-title">
+                <i class="lucide-briefcase"></i>
+                <h2>Work Experience</h2>
+            </div>
+    
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="job">
+                        <div class="job-header">
+                            <h3>Senior Software Engineer</h3>
+                            <span class="badge">2020 - Present</span>
+                        </div>
+                        <p class="company">TechCorp Solutions</p>
+                        <ul>
+                            <li>Led development of microservices architecture serving 10+ users</li>
+                            <li>Improved application performance by 45% through code optimization</li>
+                            <li>Mentored junior developers and conducted code reviews</li>
+                        </ul>
+                    </div>
+                </div>
+    
+                <div class="timeline-item">
+                    <div class="dot dot-secondary"></div>
+                    <div class="job">
+                        <div class="job-header">
+                            <h3>Software Engineer</h3>
+                            <span class="badge">2016 - 2020</span>
+                        </div>
+                        <p class="company">StartupXYZ</p>
+                        <ul>
+                            <li>Built responsive web applications using React and Redux</li>
+                            <li>Implemented RESTful APIs and database optimization</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+        <!-- Education & Skills -->
+        <div class="grid">
+            <!-- Education -->
+            <section class="section">
+                <div class="section-title">
+                    <i class="lucide-graduation-cap"></i>
+                    <h2>Education</h2>
+                </div>
+                <div class="card">
+                    <h3>Bachelor of Computer Science</h3>
+                    <p class="school">Stanford University</p>
+                    <p class="year">2012 - 2016</p>
+                </div>
+            </section>
+    
+            <!-- Skills -->
+            <section class="section">
+                <div class="section-title">
+                    <i class="lucide-code"></i>
+                    <h2>Skills</h2>
+                </div>
+                <div class="skills">
+                    <span class="tag info">JavaScript</span>
+                    <span class="tag primary">React</span>
+                    <span class="tag success">Node.js</span>
+                    <span class="tag warning">Python</span>
+                    <span class="tag info">TypeScript</span>
+                    <span class="tag primary">AWS</span>
+                    <span class="tag success">Docker</span>
+                    <span class="tag warning">MongoDB</span>
+                    <span class="tag info">PostgreSQL</span>
+                    <span class="tag primary">GraphQL</span>
+                </div>
+            </section>
+        </div>
+    </div>
+    </div>
+
+    <!-- form container -->
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.2/html2pdf.bundle.min.js"></script>
+<script src="resm.js"></script>
+</body>
+</html>
